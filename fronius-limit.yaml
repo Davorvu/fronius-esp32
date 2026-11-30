@@ -966,3 +966,5 @@ interval:
           while (count < 12 && ::lwip_recv(sock, &b, 1, 0) == 1) count++;
           ::lwip_close(sock);
           id(comm_ok) = true;
+          api:
+            reboot_timeout: 0s
